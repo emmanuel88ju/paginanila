@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Agenda de Servicios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agenda de Servicios</h1>
+        <p>Encuentra fácilmente profesionales cerca de ti</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html" class="activo">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section class="busqueda">
+        <input type="text" id="buscar" placeholder="Ej. plomero, diseñador...">
+        <button onclick="buscarServicio()">Buscar</button>
+    </section>
+
+    <section class="galeria">
+        <h2>Servicios que puedes encontrar aquí</h2>
+        <div class="imagenes-servicios">
+            <div class="imagen">
+                <img src="plomero.jpg" alt="Plomería">
+                <p>Plomería</p>
+            </div>
+            <div class="imagen">
+                <img src="electricista.jpg" alt="Electricista">
+                <p>Electricista</p>
+            </div>
+            <div class="imagen">
+                <img src="disenador.jpg" alt="Diseño gráfico">
+                <p>Diseño Gráfico</p>
+            </div>
+            <div class="imagen">
+                <img src="carpintero.jpg" alt="Carpintería">
+                <p>Carpintería</p>
+            </div>
+        </div>
+    </section>
+
+    <main id="lista-servicios">
+        <div class="servicio plomero">
+            <h3>🔧 Juan Pérez</h3>
+            <p><strong>Profesión:</strong> Plomero</p>
+            <p><strong>Teléfono:</strong> 555-123-4567</p>
+            <p><strong>Ubicación:</strong> Ciudad de México</p>
+        </div>
+
+        <div class="servicio electricista">
+            <h3>💡 María López</h3>
+            <p><strong>Profesión:</strong> Electricista</p>
+            <p><strong>Teléfono:</strong> 555-987-6543</p>
+            <p><strong>Ubicación:</strong> Puebla</p>
+        </div>
+
+        <div class="servicio disenador">
+            <h3>🎨 Carlos García</h3>
+            <p><strong>Profesión:</strong> Diseñador Gráfico</p>
+            <p><strong>Teléfono:</strong> 555-246-8100</p>
+            <p><strong>Ubicación:</strong> Guadalajara</p>
+        </div>
+
+        <div class="servicio carpintero">
+            <h3>🪚 Laura Torres</h3>
+            <p><strong>Profesión:</strong> Carpintera</p>
+            <p><strong>Teléfono:</strong> 555-999-1100</p>
+            <p><strong>Ubicación:</strong> Monterrey</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Agenda de Servicios</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

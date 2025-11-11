@@ -1,0 +1,226 @@
+/* ======== ESTILOS GENERALES ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background-color: #f3f6fa;
+    color: #333;
+}
+
+/* ======== HEADER ======== */
+header {
+    background: linear-gradient(90deg, #4a90e2, #0077c8);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+/* ======== NAV ======== */
+nav {
+    background-color: #004b8d;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    background-color: #1a73e8;
+}
+
+/* ======== SECCIONES DE INICIO ======== */
+.bienvenida {
+    text-align: center;
+    padding: 40px;
+}
+
+.boton {
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #004b8d;
+}
+
+/* ======== BUSCADOR ======== */
+.busqueda {
+    text-align: center;
+    margin: 20px;
+}
+
+.busqueda input {
+    padding: 8px;
+    width: 220px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.busqueda button {
+    padding: 8px 15px;
+    background-color: #0077c8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.busqueda button:hover {
+    background-color: #005fa3;
+}
+
+/* ======== GALERÍA DE SERVICIOS ======== */
+.galeria {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.galeria h2 {
+    margin-bottom: 20px;
+    color: #004b8d;
+}
+
+.imagenes-servicios {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.imagen {
+    text-align: center;
+}
+
+.imagen img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.imagen img:hover {
+    transform: scale(1.1);
+}
+
+.imagen p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* ======== TARJETAS DE SERVICIOS ======== */
+#lista-servicios {
+    display: none; /* oculto hasta que busquen */
+    flex-wrap: wrap;
+    justify-content: center; /* centra horizontalmente los resultados */
+    gap: 20px;
+    padding: 20px;
+    text-align: center; /* centra el texto dentro */
+}
+
+#lista-servicios.mostrar {
+    display: flex; /* se muestra solo al tener resultados */
+}
+
+.servicio {
+    width: 260px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.3s;
+    margin: 15px;
+}
+
+.servicio:hover {
+    transform: scale(1.05);
+}
+
+.servicio h3 {
+    margin-bottom: 10px;
+}
+
+/* ======== FORMULARIO DE CONTACTO ======== */
+.formulario {
+    max-width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario button {
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #004b8d;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    background-color: #004b8d;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servicio {
+        width: 90%;
+    }
+
+    .imagenes-servicios {
+        flex-direction: column;
+        align-items: center;
+    }
+}
